@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/nx-workspace1"
+    },
+    {
+      "path": "./apps/nx-workspace2"
+    }
+  ]
+}
